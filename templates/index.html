@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Sales Data</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center">
+  <div class="bg-white shadow-2xl rounded-2xl p-10 w-full max-w-md text-center">
+    <h1 class="text-3xl font-bold text-indigo-600 mb-6">Sales Forecasting</h1>
+    
+    <form action="/forecast" method="post" enctype="multipart/form-data" class="space-y-6">
+      <input type="file" name="file" required 
+             class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500">
+      
+      <button type="submit" 
+              class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-semibold py-3 rounded-lg shadow-lg transition duration-300">
+        Upload & Forecast
+      </button>
+    </form>
+  </div>
+</body>
+</html>
